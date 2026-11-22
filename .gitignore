@@ -1,0 +1,19 @@
+data/
+responses.csv
+excluded_rows.csv
+*.sav
+*.xlsx
+*.xls
+*.parquet
+__pycache__/
+*.pyc
+.venv/
+venv/
+.Rhistory
+.RData
+*.log
+
+# Local analysis inputs and generated files
+tables/
+*.csv~
+.DS_Store
