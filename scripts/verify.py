@@ -1,4 +1,4 @@
-"""Check the independent fit against the original lavaan outputs and downstream totals."""
+# Check the independent fit against the original lavaan outputs 
 from pathlib import Path
 import numpy as np
 import pandas as pd
