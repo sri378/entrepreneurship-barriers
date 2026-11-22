@@ -1,4 +1,4 @@
-"""Usage: python scripts/data_prep.py /path/to/astra_methodology_review"""
+
 import sys
 from pathlib import Path
 import hashlib
