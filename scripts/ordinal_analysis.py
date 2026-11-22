@@ -1,7 +1,4 @@
-"""Independent limited-information ordinal DWLS, sandwich SEs and mean/variance adjusted tests.
-The primary R implementation is sem_analysis.R. Here complete six-category
-items allow explicit threshold and common-loading constraints on the response scale.
-"""
+# The primary R implementation is sem_analysis.R. 
 from pathlib import Path
 from itertools import combinations
 import numpy as np
