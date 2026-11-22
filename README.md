@@ -1,7 +1,7 @@
 # Entrepreneurial Barriers and Intention
 
 Analysis of perceived cognitive, regulative and normative barriers
-and entrepreneurial intention among business students in the Maldives.
+and entrepreneurial intention among business students.
 
 ## Methods
 
