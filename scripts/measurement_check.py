@@ -1,4 +1,3 @@
-"""Independent ordinal point-estimate cross-check. No Python result is labelled lavaan."""
 from pathlib import Path
 from itertools import combinations
 import sys
