@@ -1,4 +1,3 @@
-"""Repeated nested CV and fixed holdout. Row means need no estimated preprocessing."""
 import itertools
 import math
 from pathlib import Path
